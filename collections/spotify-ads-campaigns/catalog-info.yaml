@@ -1,0 +1,11 @@
+apiVersion: usebruno.com/v1alpha1
+kind: Bruno
+metadata:
+  name: spotify-ads-campaigns-collection
+  title: Spotify Ads Campaigns
+spec:
+  type: collection
+  owner: ads-team
+  url: https://github.com/usebruno/bruno-backstage-plugin-demo-data/tree/main/collections/spotify-ads-campaigns
+  partOf:
+    - api:default/spotify-ads

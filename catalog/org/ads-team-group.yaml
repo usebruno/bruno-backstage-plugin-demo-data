@@ -1,0 +1,32 @@
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: ads-team
+  title: Ads Team
+  description: Runs the advertising platform and ad campaigns.
+spec:
+  type: team
+  profile:
+    displayName: Ads Team
+  parent: engineering
+  children: []
+---
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: emma-wilson
+spec:
+  profile:
+    displayName: Emma Wilson
+    email: emma.wilson@example.com
+  memberOf: [ads-team]
+---
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: mateo-lopez
+spec:
+  profile:
+    displayName: Mateo Lopez
+    email: mateo.lopez@example.com
+  memberOf: [ads-team]

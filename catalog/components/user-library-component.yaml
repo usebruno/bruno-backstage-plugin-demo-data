@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: user-library
+  description: User library and profile service
+spec:
+  type: service
+  lifecycle: production
+  owner: artists-team
+  system: artist-engagement-portal
+  providesApis: [spotify-library-users]
+  consumesApis: [spotify-catalog]

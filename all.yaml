@@ -1,0 +1,19 @@
+apiVersion: backstage.io/v1alpha1
+kind: Location
+metadata:
+  name: bruno-backstage-plugin-demo-data
+  description: Demo catalog entities and Bruno collections for the Bruno Backstage plugin
+spec:
+  targets:
+    - ./catalog/all-apis.yaml
+    - ./catalog/all-components.yaml
+    - ./catalog/all-domains.yaml
+    - ./catalog/all-resources.yaml
+    - ./catalog/all-systems.yaml
+    - ./catalog/org.yaml
+    - ./collections/spotify-ads-campaigns/catalog-info.yaml
+    - ./collections/spotify-music-discovery/catalog-info.yaml
+    - ./collections/spotify-playback/catalog-info.yaml
+    - ./collections/spotify-playlists-library/catalog-info.yaml
+    - ./collections/spotify-podcasts/catalog-info.yaml
+    - ./collections/spotify-web-api/catalog-info.yaml

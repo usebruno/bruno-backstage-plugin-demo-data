@@ -1,0 +1,12 @@
+apiVersion: usebruno.com/v1alpha1
+kind: Bruno
+metadata:
+  name: spotify-podcasts-collection
+  title: Spotify Podcasts
+spec:
+  type: collection
+  owner: podcast-team
+  url: https://github.com/usebruno/bruno-backstage-plugin-demo-data/tree/main/collections/spotify-podcasts
+  partOf:
+    - api:default/spotify-podcasts-audiobooks
+    - api:default/spotify-library-users

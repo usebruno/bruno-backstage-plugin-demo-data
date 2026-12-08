@@ -1,0 +1,32 @@
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: podcast-team
+  title: Podcast Team
+  description: Builds podcast and audiobook experiences.
+spec:
+  type: team
+  profile:
+    displayName: Podcast Team
+  parent: engineering
+  children: []
+---
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: lucas-martin
+spec:
+  profile:
+    displayName: Lucas Martin
+    email: lucas.martin@example.com
+  memberOf: [podcast-team]
+---
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: olivia-brown
+spec:
+  profile:
+    displayName: Olivia Brown
+    email: olivia.brown@example.com
+  memberOf: [podcast-team]

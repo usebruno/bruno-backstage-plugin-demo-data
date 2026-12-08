@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: ads-platform
+  description: Ad campaign management
+spec:
+  owner: ads-team
+  domain: advertising

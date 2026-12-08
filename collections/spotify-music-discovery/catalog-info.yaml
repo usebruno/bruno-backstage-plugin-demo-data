@@ -1,0 +1,12 @@
+apiVersion: usebruno.com/v1alpha1
+kind: Bruno
+metadata:
+  name: spotify-music-discovery-collection
+  title: Spotify Music Discovery
+spec:
+  type: collection
+  owner: artists-team
+  url: https://github.com/usebruno/bruno-backstage-plugin-demo-data/tree/main/collections/spotify-music-discovery
+  partOf:
+    - api:default/spotify-catalog
+    - api:default/spotify-search-browse

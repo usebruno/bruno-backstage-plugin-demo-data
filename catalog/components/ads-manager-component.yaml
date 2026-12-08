@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ads-manager
+  description: Ad campaign manager service
+spec:
+  type: service
+  lifecycle: production
+  owner: ads-team
+  system: ads-platform
+  providesApis: [spotify-ads]
+  consumesApis: [spotify-podcasts-audiobooks]

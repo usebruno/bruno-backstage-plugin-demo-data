@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: engineering
+  title: Engineering
+  description: The engineering organization
+spec:
+  type: organization
+  profile:
+    displayName: Engineering
+  children:
+    - artists-team
+    - playback-team
+    - podcast-team
+    - ads-team

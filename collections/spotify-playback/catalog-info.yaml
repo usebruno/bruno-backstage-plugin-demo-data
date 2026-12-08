@@ -1,0 +1,11 @@
+apiVersion: usebruno.com/v1alpha1
+kind: Bruno
+metadata:
+  name: spotify-playback-collection
+  title: Spotify Playback
+spec:
+  type: collection
+  owner: playback-team
+  url: https://github.com/usebruno/bruno-backstage-plugin-demo-data/tree/main/collections/spotify-playback
+  partOf:
+    - api:default/spotify-player

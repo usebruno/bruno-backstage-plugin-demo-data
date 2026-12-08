@@ -1,0 +1,12 @@
+apiVersion: usebruno.com/v1alpha1
+kind: Bruno
+metadata:
+  name: spotify-playlists-library-collection
+  title: Spotify Playlists & Library
+spec:
+  type: collection
+  owner: playback-team
+  url: https://github.com/usebruno/bruno-backstage-plugin-demo-data/tree/main/collections/spotify-playlists-library
+  partOf:
+    - api:default/spotify-playlists
+    - api:default/spotify-library-users

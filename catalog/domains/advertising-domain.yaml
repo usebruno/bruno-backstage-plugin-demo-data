@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Domain
+metadata:
+  name: advertising
+  title: Advertising
+  description: Everything related to advertising
+spec:
+  owner: ads-team

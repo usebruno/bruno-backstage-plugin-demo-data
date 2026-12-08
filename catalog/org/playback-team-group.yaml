@@ -1,0 +1,42 @@
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: playback-team
+  title: Playback Team
+  description: Owns audio playback, playlists and the playback SDK.
+spec:
+  type: team
+  profile:
+    displayName: Playback Team
+  parent: engineering
+  children: []
+---
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: ava-johnson
+spec:
+  profile:
+    displayName: Ava Johnson
+    email: ava.johnson@example.com
+  memberOf: [playback-team]
+---
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: ethan-garcia
+spec:
+  profile:
+    displayName: Ethan Garcia
+    email: ethan.garcia@example.com
+  memberOf: [playback-team]
+---
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: noah-kim
+spec:
+  profile:
+    displayName: Noah Kim
+    email: noah.kim@example.com
+  memberOf: [playback-team]
