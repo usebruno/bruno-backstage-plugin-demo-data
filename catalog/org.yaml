@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Location
+metadata:
+  name: example-org
+  description: A collection of all example Groups and Users
+spec:
+  targets:
+    - ./org/engineering-group.yaml
+    - ./org/guests-group.yaml
+    - ./org/artists-team-group.yaml
+    - ./org/playback-team-group.yaml
+    - ./org/podcast-team-group.yaml
+    - ./org/ads-team-group.yaml

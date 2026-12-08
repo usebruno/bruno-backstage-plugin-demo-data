@@ -1,0 +1,16 @@
+apiVersion: usebruno.com/v1alpha1
+kind: Bruno
+metadata:
+  name: spotify-web-api-collection
+  title: Spotify Web API
+spec:
+  type: collection
+  owner: engineering
+  url: https://github.com/usebruno/bruno-backstage-plugin-demo-data/tree/main/collections/spotify-web-api
+  partOf:
+    - api:default/spotify-catalog
+    - api:default/spotify-search-browse
+    - api:default/spotify-player
+    - api:default/spotify-playlists
+    - api:default/spotify-library-users
+    - api:default/spotify-podcasts-audiobooks

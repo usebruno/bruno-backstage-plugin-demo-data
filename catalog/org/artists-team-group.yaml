@@ -1,0 +1,42 @@
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: artists-team
+  title: Artists Team
+  description: Builds artist pages, artist search and the user library.
+spec:
+  type: team
+  profile:
+    displayName: Artists Team
+  parent: engineering
+  children: []
+---
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: liam-chen
+spec:
+  profile:
+    displayName: Liam Chen
+    email: liam.chen@example.com
+  memberOf: [artists-team]
+---
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: maya-patel
+spec:
+  profile:
+    displayName: Maya Patel
+    email: maya.patel@example.com
+  memberOf: [artists-team]
+---
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: sofia-rossi
+spec:
+  profile:
+    displayName: Sofia Rossi
+    email: sofia.rossi@example.com
+  memberOf: [artists-team]
