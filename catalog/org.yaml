@@ -11,3 +11,4 @@ spec:
     - ./org/playback-team-group.yaml
     - ./org/podcast-team-group.yaml
     - ./org/ads-team-group.yaml
+    - ./org/bruno-testers-group.yaml

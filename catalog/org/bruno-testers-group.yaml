@@ -1,0 +1,65 @@
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: bruno-admins
+  title: Bruno Admins
+  description: Can add, edit and delete Bruno collections.
+spec:
+  type: team
+  children: []
+---
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: bruno-editors
+  title: Bruno Editors
+  description: Can edit Bruno collections, but not add or delete them.
+spec:
+  type: team
+  children: []
+---
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: bruno-viewers
+  title: Bruno Viewers
+  description: Can only view Bruno collections.
+spec:
+  type: team
+  children: []
+---
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: devsi
+spec:
+  profile:
+    displayName: Devsi
+  memberOf: [bruno-admins]
+---
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: lokesh
+spec:
+  profile:
+    displayName: Lokesh
+  memberOf: [bruno-editors]
+---
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: abhishek.devgan
+spec:
+  profile:
+    displayName: Abhishek Devgan
+  memberOf: [bruno-editors]
+---
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: aparna
+spec:
+  profile:
+    displayName: Aparna
+  memberOf: [bruno-viewers]
